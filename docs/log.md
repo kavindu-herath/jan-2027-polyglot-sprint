@@ -1,0 +1,1 @@
+- **2027-01-01 (Day 1):** Repo init + C dynamic array memory lab
