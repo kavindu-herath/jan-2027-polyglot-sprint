@@ -1,0 +1,10 @@
+﻿*.exe
+*.out
+*.o
+bin/
+obj/
+target/
+.vs/
+nbproject/private/
+*.properties
+.DS_Store
